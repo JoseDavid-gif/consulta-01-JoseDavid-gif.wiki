@@ -29,7 +29,7 @@ MongoDB es un sistema de base de datos NoSQL orientada a documentos y de código
 - Consultas y análisis potentes.
 - Acceso a datos con amplio soporte.
 
-**Requisitos**
+**Requisitos para instalación**
 
 - Ubuntu.
 - Acceso a una terminal.
@@ -79,11 +79,11 @@ ir a la página oficial y descarga el .deb para Ubuntu:
 
    - Ubica el archivo descargado en la carpeta Descargas
 
-Ejecutar en el terminal
+**Ejecutar en el terminal**
 
 - sudo dpkg -i mongodb-compass-*.deb
 
-En caso de error de dependecias
+**En caso de error de dependecias**
 
 - sudo apt --fix-broken install
 
