@@ -91,7 +91,7 @@ ir a la página oficial y descarga el .deb para Ubuntu:
 **Después de la instalación exitosa ejecutar:**
 
 
-- mongodb-compass
+- **mongodb-compass**
 
 ![imagen](https://github.com/user-attachments/assets/3994fbb7-f24e-4c55-bb4b-191660222ea2)
 
