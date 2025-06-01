@@ -97,7 +97,7 @@ En caso de error de dependecias
 
 **Comando para verificar si el servicio MongoDB esta activo**
 
-- sudo systemctl status mongod
+- **sudo systemctl status mongod**
 
 ![imagen](https://github.com/user-attachments/assets/14d65e3e-8a92-473d-8a45-8357148f6b18)
 
